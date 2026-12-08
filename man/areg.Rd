@@ -30,9 +30,6 @@ classical mutivariate regression.
 \item{xnew}{
 If you have new data use it, otherwise leave it NULL.
 }
-\item{ncores}{
-The number of cores to use for parallel computations.
-}
 \item{yb}{
 If you have already transformed the data using the \eqn{\alpha}-transformation with
 the same \eqn{\alpha} as given in the argument "a", put it here. Othewrise leave it NULL.

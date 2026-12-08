@@ -1,4 +1,4 @@
-alfa.reg <- function(y, x, a, xnew = NULL, yb = NULL) {
+areg <- function(y, x, a, xnew = NULL, yb = NULL) {
 
   reg <- function(para, ya, ax, a, ha, d, D) {
     be <- matrix(para, ncol = d)
