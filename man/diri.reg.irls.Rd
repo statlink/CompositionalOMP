@@ -69,7 +69,7 @@ R implementation and documentation: Michail Tsagris \email{mtsagris@uoc.gr}.
 }
 
 \seealso{
-\code{\link{diri.gomp}, \link{cv.diri.gomp}}
+\code{\link{diri.gomp}, \link{cv.diri.gomp}, \link{areg}}
 }
 
 \examples{

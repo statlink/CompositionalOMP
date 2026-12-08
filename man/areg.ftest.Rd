@@ -60,7 +60,7 @@ R implementation and documentation: Michail Tsagris \email{mtsagris@uoc.gr}.
 %}
 
 \seealso{
-\code{ \link{areg.gomp.path}, \link{diri.gomp} }
+\code{ \link{areg.gomp}, \link{areg} }
 }
 
 \examples{
