@@ -4,7 +4,12 @@ cv.zadr.gomp <- function(y, x, sig = 0.05, nfolds = 10, folds = NULL, ncores = 1
   y <- as.matrix(y)
   force(sig)
   n <- dim(y)[1]   ;   D <- dim(y)[2]
-  if ( is.null(folds) )  folds <- Compositional::makefolds(1:n, nfolds = nfolds, stratified = FALSE)
+  if ( is.null(folds) ) {
+    id <- numeric(n[i])
+    sel1 <- which( Rfast::rowsums(y > 0) == D )
+    id[sel1] <- 1
+    folds <- Compositional::makefolds(id, nfolds = 10, stratified = TRUE)
+  }
   nfolds <- length(folds)
   apa <- proc.time()
 
