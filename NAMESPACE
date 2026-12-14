@@ -3,7 +3,8 @@ importFrom(Rcpp, evalCpp)
 
 importFrom("Compositional", alfa, diri.nr,
            makefolds, frechet)
-importFrom("CompositionalSR", areg, alfa.betest)
+importFrom("CompositionalSR", areg)
+importFrom("CompositionalZADR", zadr.irls)
 importFrom("Rfast", eachcol.apply, eachrow, standardise,
            colmeans, rowsums, Table)
 importFrom("rangen", Sample.int)

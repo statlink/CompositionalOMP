@@ -9,9 +9,9 @@ cv.diri.gomp <- function(y, x, sig = 0.05, nfolds = 10, folds = NULL, ncores = 1
   apa <- proc.time()
 
   kldfun <- function(ytest, est) {
-    est <- pmax(est, .Machine$double.eps)
     kl <- ytest * log(ytest / est)
-    sum(kl, na.rm = TRUE) / dim(ytest)[1]   ## na.rm removes the 0 * log(0) NaNs
+    kl[ is.infinite(kl) ] <- NA
+    sum(kl, na.rm = TRUE) / dim(ytest)[1]
   }
 
   predfun <- function(res, be, xtest, ytrain, ntest) {

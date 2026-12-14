@@ -14,13 +14,16 @@ boot.gomp(y, x, type = "areg", a = 1, sig = 0.05, B = 500, ncores = 1)
 
 \arguments{
 \item{y}{
-The compositional responses, zero values are allowed, only if type = "areg".
+The compositional responses, zero values are allowed, only if type = "areg"
+or "zadr".
 }
 \item{x}{
-A matrix with continuous data, where the rows denote the observations and the columns are the variables.
+A matrix with continuous data, where the rows denote the observations and the
+columns are the variables.
 }
 \item{type}{
-Use either "areg" for \eqn{\alpha}-regression, or "diri" for Dirichlet regression.
+Use either "areg" for \eqn{\alpha}-regression, "diri" for Dirichlet regression, or
+"zadr" for zero adjusted Dirichlet regression.
 }
 \item{a}{
 The value of \eqn{\alpha} for the \eqn{\alpha}-transformation.
@@ -48,15 +51,20 @@ proportion of selection for the p-value based CR-OMP.
 }
 
 \references{
-Pati Y. C., Rezaiifar R. and Krishnaprasad P. S. (1993). Orthogonal matching pursuit: Recursive function approximation with applications to wavelet decomposition. In Signals, Systems and Computers. 1993 Conference Record of The Twenty-Seventh Asilomar Conference on. IEEE.
+Pati Y. C., Rezaiifar R. and Krishnaprasad P. S. (1993). Orthogonal matching pursuit:
+Recursive function approximation with applications to wavelet decomposition.
+In Signals, Systems and Computers. 1993 Conference Record of The Twenty-Seventh
+Asilomar Conference on. IEEE.
 
 Davis G. (1994). Adaptive Nonlinear Approximations. PhD thesis.
 http://www.geoffdavis.net/papers/dissertation.pdf
 
-Mallat S. G. and Zhang Z. (1993). Matching pursuits with time-frequency dictionaries. IEEE Transactions on signal processing, 41(12), 3397--3415.
+Mallat S. G. and Zhang Z. (1993). Matching pursuits with time-frequency dictionaries.
+IEEE Transactions on signal processing, 41(12), 3397--3415.
 https://www.di.ens.fr/~mallat/papiers/MallatPursuit93.pdf
 
-Tsagris M., Papadovasilakis Z., Lakiotaki K. and Tsamardinos I. (2018). Efficient feature selection on gene expression data: Which algorithm to use? BioRxiv.
+Tsagris M., Papadovasilakis Z., Lakiotaki K. and Tsamardinos I. (2018).
+Efficient feature selection on gene expression data: Which algorithm to use? BioRxiv.
 
 Tsagris M., Papadovasilakis Z., Lakiotaki K. and Tsamardinos I. (2022).
 The \eqn{\gamma}-OMP algorithm for feature selection with application to gene expression data.

@@ -9,6 +9,9 @@ boot.gomp <- function(y, x, type = "areg", a = 1, sig = 0.05, B = 500, ncores = 
     if ( type == "diri" ) {
       mod <- CompositionalOMP::diri.gomp(yb, xb, sig = sig)
       pvalue <- mod$pvalue.res[-1, 1]  ;  ic <- mod$ebic.res[-1, 1]
+    } else if ( type == "zadr" ) {
+      mod <- CompositionalOMP::zadr.gomp(yb, xb, a = a, sig = sig)
+      pvalue <- mod$pvalue.res[-1, 1]  ;  ic <- mod$bic.res[-1, 1]
     } else if ( type == "areg" ) {
       mod <- CompositionalOMP::areg.gomp(yb, xb, a = a, sig = sig)
       pvalue <- mod$pvalue.res[-1, 1]  ;  ic <- mod$bic.res[-1, 1]

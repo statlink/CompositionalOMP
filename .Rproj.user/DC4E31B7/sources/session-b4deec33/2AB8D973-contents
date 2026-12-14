@@ -1,0 +1,16 @@
+useDynLib(CompositionalOMP, .registration = TRUE)
+importFrom(Rcpp, evalCpp)
+
+importFrom("Compositional", alfa, diri.nr,
+           makefolds, frechet)
+importFrom("CompositionalSR", areg)
+importFrom("CompositionalZADR", zadr.irls)
+importFrom("Rfast", eachcol.apply, eachrow, standardise,
+           colmeans, rowsums, Table)
+importFrom("rangen", Sample.int)
+importFrom("stats", pchisq, pf, model.matrix)
+importFrom("minpack.lm", nls.lm)
+import("parallel")
+
+exportPattern("^[[:alpha:]]+")
+

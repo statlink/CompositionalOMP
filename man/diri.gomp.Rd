@@ -1,11 +1,11 @@
 \name{diri.gomp}
 \alias{diri.gomp}
 \title{
-The CR-OMP algorithm using Dirichlet-regression
+The CR-OMP algorithm using Dirichlet regression
 }
 
 \description{
-The CR-OMP algorithm using Dirichlet-regression.
+The CR-OMP algorithm using Dirichlet regression.
 }
 
 \usage{
@@ -57,17 +57,6 @@ Tsagris M., Papadovasilakis Z., Lakiotaki K. and Tsamardinos I. (2018). Efficien
 Tsagris M., Papadovasilakis Z., Lakiotaki K. and Tsamardinos I. (2022).
 The \eqn{\gamma}-OMP algorithm for feature selection with application to gene expression data.
 IEEE/ACM Transactions on Computational Biology and Bioinformatics, 19(2): 1214--1224.
-
-Tsagris M. and Pantazis Y. (2026). The \eqn{\alpha}--regression for compositional data:
-a unified framework for standard, temporal and spatial regression models including compositional
-predictors. https://arxiv.org/pdf/2510.12663
-
-Tsagris M. (2015). Regression analysis with compositional data containing zero values.
-Chilean Journal of Statistics, 6(2): 47-57. https://arxiv.org/pdf/1508.01913v1.pdf
-
-Tsagris M.T., Preston S. and Wood A.T.A. (2011). A data-based power transformation for
-compositional data. In Proceedings of the 4th Compositional Data Analysis Workshop, Girona, Spain.
-https://arxiv.org/pdf/1106.1451.pdf
 
 Chen J. and Chen Z. (2012). Extended BIC for small-n-large-P sparse GLM.
 Statistica Sinica, 22(2): 555--574.
